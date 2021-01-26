@@ -12,8 +12,11 @@ Call the function `BEC_Calibration` in your master script. It requires the follo
 * _AllData_: the data structure
 * The type of cost discounting that you want to calibrate: set value to either 1 (delay), 2 (risk), 3 (physical effort), or 4 (mental effort).
 * _window_: the Psychtoolbox window
-* A figure flag: set to (0) for not showing a figure, set to (1) save a summary figure at the end of the calibration in _AllData.savedir_
-[AllData,exitflag] = BEC_Calibration(AllData,i_type,window,1);
+* A figure flag: set to (0) for not showing a figure, set to (1) save a summary figure at the end of the calibration in _AllData.savedir_, but do not produce that figure because the Psychtoolbox screen is open, or set to (2) to produce a figure that will get updated real-time, just for demonstration purposes.
+The output produced is:
+* _AllData_, which now contains a field _AllData.calibration.(typename)_ with the calibration results.
+* _exitflag_: 0 by default, but will be flagged to '1' if ESCAPE was pressed during the choice presentation and the calibration was prematurely terminated.
+The results of the calibration can be saved once the calibration is complete (it is not saved during the calibration procedure).
 
 ### Related pages
 * **Presenting choices**
