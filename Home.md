@@ -13,5 +13,5 @@ The toolbox was first developed in 2020, when it was used and improved in multip
 As of 2021, this wiki is online. Should the information on this wiki not suffice, you can e-mail me (roelandheerema@hotmail.com).
 
 ### How this wiki is organized
-The first page to read is _**Getting Started**_, which explains the main logic behind the toolbox and its functions and settings. It also highlights some useful functions.
-Apart from that, there will be dedicated pages to the main uses of BECHAMEL, so: [emotion induction](https://github.com/MBB-team/BECHAMEL/wiki/Emotion-induction), mood induction, presenting choices, choice calibration, online trial generation (with and without VBA), model-based analysis of choice data, and other useful functions.
+The first page to read is _**[Getting Started](https://github.com/MBB-team/BECHAMEL/wiki/Getting-Started)**_, which explains the main logic behind the toolbox and its functions and settings.\
+Apart from that, there will be dedicated pages to the main uses of BECHAMEL, so: [emotion induction](https://github.com/MBB-team/BECHAMEL/wiki/Emotion-induction), mood induction, [presenting choices](https://github.com/MBB-team/BECHAMEL/wiki/Presenting-ch), [choice calibration](https://github.com/MBB-team/BECHAMEL/wiki/Choice-calibration), online trial generation (with and without VBA), model-based analysis of choice data, and other useful functions.
