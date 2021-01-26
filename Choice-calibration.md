@@ -1,0 +1,20 @@
+### How does choice calibration work?
+To best get an idea of how the choice calibration works, you can try it yourself by running the `BEC_Demo_Calibration` script.\
+In the first lines of the script, under the section _What do you want to demonstrate?_, there are three settings to be set:
+* **choicetype**: which type of cost do you want to feature? Set the value to either 1 (delay), 2 (risk), 3 (physical effort), or 4 (mental effort).
+* **n_example_trials**: number of example trials (with random costs and rewards) you want to show before starting the calibration. Example trials have more accompanying text on screen.
+* **n_calibration_trials**: number of calibration trials
+
+The demonstration will show you that the estimated indifference curve gets updated and gradually shifts away from its initially set (agnostic) prior values. This is done iteratively using an online trial generation procedure. A figure is produced that visualizes this procedure and shows you the update with every choice you make. The colors in the grid present the likelihood of being at indifference: yellow means a high probability of being at indifference, blue values are further removed from the indifference curve.
+
+### Running the calibration procedure
+Call the function `BEC_Calibration` in your master script. It requires the following input:
+* _AllData_: the data structure
+* The type of cost discounting that you want to calibrate: set value to either 1 (delay), 2 (risk), 3 (physical effort), or 4 (mental effort).
+* _window_: the Psychtoolbox window
+* A figure flag: set to (0) for not showing a figure, set to (1) save a summary figure at the end of the calibration in _AllData.savedir_
+[AllData,exitflag] = BEC_Calibration(AllData,i_type,window,1);
+
+### Related pages
+* **Presenting choices**
+* **Online trial generation**
