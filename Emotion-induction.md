@@ -2,11 +2,11 @@
 
 BECHAMEL contains the scripts and stimuli to induce emotions according to the experiments of Roeland Heerema.
 The idea is simple: present a combination of a text vignette and a piece of music for a given amount of time, and then go on to present a follow-up task. This task can be anything that you're interested in, but in the BECHAMEL context it is economic decisions. In order to enhance the likelihood of emotional spillover, the music keeps on playing after the vignette has disappeared off screen, until you turn it off.
-The vignette stimuli can be found in the **Emotion stimuli** section of `BEC_Settings`. The music stimuli are in the **Stimuli** subfolder of the toolbox.
+The vignette stimuli can be found in the ***Emotion stimuli*** section of `BEC_Settings`. The music stimuli are in the ***Stimuli*** subfolder of the toolbox.
 
 ### Main functions from the toolbox
 
-Below are a few lines of example code that should meet most users' purposes.
+Below are a the functions that should meet most users' purposes, presented in a chronological order of how they would likely be used during the experiment.
 
 * **"Wash out"** any prior emotional state by telling participants to relax and clear their mind.
 > `BEC_Washout(window,AllData);`
@@ -17,7 +17,7 @@ Below are a few lines of example code that should meet most users' purposes.
 * **Preliminary termination**. Note that is good practice in BECHAMEL to allow the experiment to be terminated by pressing the ESCAPE key, in which case _exitflag = 1_. By calling `BEC_ExitExperiment(AllData)`, you make sure all is properly saved (data), closed (Psychtoolbox windows), and terminated (connected hardware, e.g. the eyetracker) when you close.
 > `if exitflag; BEC_ExitExperiment(AllData); return; end %Terminate experiment`
 
-* (You can now present your task, e.g. a battery of economic choices:)
+* (You can now present your task, e.g. in order to present one economic choice:)
 > `[trialoutput,exitflag] = BEC_ShowChoice(window,AllData.exp_settings,trialinput);`
 
 * **Stop the music** at any time with the command `clear player`. Note that the variable _player_ is outputted by the emotion induction script and that music is presented using Matlab's own sound player code, i.e. _NOT_ using the sound playing functions from the Psychtoolbox. The reason for this is that these Psychtoolbox functions persistently yet unpredictably gave very deep errors on the Windows computers from the PRISME classroom.
@@ -27,5 +27,5 @@ Below are a few lines of example code that should meet most users' purposes.
 
 ### Example code
 
-The script `BEC_Master_Emotion` gives an example of an emotion induction experiment./
+The script `BEC_Master_Emotion` gives an example of an emotion induction experiment.\
 _[NOTE: it is not presently in a working state, so this function is only to be taken as an example.]_
