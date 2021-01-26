@@ -1,4 +1,4 @@
-# Welcome to the BECHAMEL wiki!
+### Welcome to the BECHAMEL wiki!
 
 BECHAMEL stands for **Battery of Economic CHoices And Mood/Emotion Links**. Thus, it has two purposes: to induce moods or emotions, and to present economic choices. For these purposes, a series of functions have been made that build upon the [Psychtoolbox](http://psychtoolbox.org/) for all things visual, and the [VBA toolbox](https://mbb-team.github.io/VBA-toolbox/) for (almost) all things related to modelling.
 
