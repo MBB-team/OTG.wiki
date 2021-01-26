@@ -29,7 +29,7 @@ See the example code below for a convenient way of creating and saving the ***Al
 >             AllData.exp_settings = BEC_Settings; %Settings structure
 >             AllData.initials = input('Initials: ','s'); %Participant data
 >             savename = [AllData.initials '_' datestr(clock,30)]; %Directory name where the dataset will be saved
->             AllData.savedir = [exp_settings.datadir filesep savename]; %Path of the directory where the data will be saved      
+>             AllData.savedir = [exp_settings.datadir filesep savename]; %Directory path where the data will be saved      
 >             mkdir(exp_settings.datadir,savename); %Create the directory where the data will be stored
 >             disp('Dataset and directory created.')
 >         else %A dataset already exists
