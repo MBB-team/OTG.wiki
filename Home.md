@@ -3,6 +3,7 @@ _To do list for BECHAMEL:_
 * _Change the delay visualization: this will affect the functions `BEC_DrawDelayCost`, `BEC_ShowChoice`, and `BEC_Settings`. **Once this is done, a standalone version of BECHAMEL will go online that should be fully functional. At some later point, the extra features below will be added**._
 * _Implement eyetracking (setting markers and "scenes", Eyetribe calibration, data saving)_
 * _Implement touchscreen compatibility for PRISME touchscreen computers, and Microsoft Surface (probably)_
+* _Example master script for incidental emotion studies_
 
 ### What is BECHAMEL?
 BECHAMEL stands for **Battery of Economic CHoices And Mood/Emotion Links**. Thus, it has two purposes: to induce moods or emotions, and to present economic choices. For these purposes, a Matlab toolbox of scripts and functions has been made using the [Psychtoolbox](http://psychtoolbox.org/) for all things visual, and the [VBA toolbox](https://mbb-team.github.io/VBA-toolbox/) for (almost) all things related to modelling.\
