@@ -20,3 +20,5 @@ This structure is created at the beginning of the experiment and should have the
     * ***AllData.triallist*** can also be called by the choice trial generation functions, `BEC_OnlineTrialGeneration` and `BEC_OnlineTrialGeneration_VBA` if the order of choice trials to be presented is predefined, but if it is not, an algorithm inside these functions will present each subsequent choice trial automatically in a fully counterbalanced manner.
 
 See the example code below from `BEC_Master_Mood` for a convenient way of creating and saving the ***AllData*** structure when you start your experiment.
+
+https://github.com/MBB-team/BECHAMEL/blob/5f549a835755f12b8b2243a06c89d2c0d51980c5/BEC_Master_Mood.m#L9-L27
