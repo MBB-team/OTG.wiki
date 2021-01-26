@@ -1,6 +1,6 @@
 _Note [January 2021]: this wiki is under construction!_
 _To do list for BECHAMEL:_
-* _Change the delay visualization: this will affect the functions `BEC_DrawDelayCost`, `BEC_ShowChoice`, and `BEC_Settings`. *Once this is done, a standalone version of BECHAMEL will go online that should be fully functional. At some later point, the extra features below will be added*._
+* _Change the delay visualization: this will affect the functions `BEC_DrawDelayCost`, `BEC_ShowChoice`, and `BEC_Settings`. **Once this is done, a standalone version of BECHAMEL will go online that should be fully functional. At some later point, the extra features below will be added**._
 * _Implement eyetracking (setting markers and "scenes", Eyetribe calibration, data saving)_
 * _Implement touchscreen compatibility for PRISME touchscreen computers, and Microsoft Surface (probably)_
 
