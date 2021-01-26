@@ -8,5 +8,5 @@ As of 2021, this wiki is online. Should the information on this wiki not suffice
 
 _[Note: January 2021, wiki is under construction!]_
 
-The first page to read is *_Getting Started_*, which explains the main logic behind the toolbox and its functions and settings. It also highlights some useful functions.
+The first page to read is _**Getting Started**_, which explains the main logic behind the toolbox and its functions and settings. It also highlights some useful functions.
 Apart from that, there will be dedicated pages to the main uses of BECHAMEL, so: emotion induction, mood induction, presenting choices, choice calibration, online trial generation (with and without VBA), model-based analysis of choice data, and other useful functions.
