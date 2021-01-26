@@ -25,7 +25,18 @@ Below are a the functions that should meet most users' purposes, presented in a 
 * **Rate the emotional state**. The current default is that when asked to rate one's emotions, the participant evaluates feelings of _happiness_, _sadness_, and _curiosity_. Upon presenting the screen, the cursor becomes active and follows movements of the mouse. A level of affect is selected by clicking on the cursor. The participant is then prompted with two buttons allowing to select to confirm or correct the given ratings.
 > `[RateHappy,RateSad,RateCurious] = BEC_RateEmotion(window,AllData);`
 
-### Example code
+### Emotion trial generation settings
+In ***exp_settings.trialgen_emotions***, you can set all the values that are relevant to your emotion induction experiment:
+* emotionnames = {'Happy','Sad','Neutral'};
+* n_inductions = 60;   %total number of inductions
+* i_break = 31;        %break at the beginning of this trial
+* n_emotions = 3;      %number of different emotions
+* n_music_stim = 5;    %number of different music stimuli
+* i_music_emo = 1:2;   %indices of emotions that have music (happiness and sadness)
+* i_neutral = 3;       %index of the neutral condition
+* inductions_per_emo = 20;     %number of inductions per emotion condition
+* choices_per_induction = 6;   %number of choices following each induction
 
+### Example code
 The script `BEC_Master_Emotion` gives an example of an emotion induction experiment.\
 _[NOTE: it is not presently in a working state, so this function is only to be taken as an example.]_
