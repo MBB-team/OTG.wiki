@@ -1,6 +1,8 @@
 ### The logic of BECHAMEL
 
-In BECHAMEL, you will find two structures that are constantly referred to: **_AllData_** and **_exp_settings_**. Almost all functions require one of these structures to be inserted.The first, unsurprisingly, is coded so as to make a single structure that contains all collected data. The second structure contains all the settings that are required when using BECHAMEL - there are very few fixed values in all of the scripts and functions in the toolbox, so you can customize a great deal about the experiment by editing this structure.\
+The easiest way to get started is by having a look at the example master script `BEC_Master_Mood`. Throughout this wiki, the nomenclature and function usage from that example script will be used.
+
+In BECHAMEL, you will find two structures that are constantly referred to: ***AllData*** and ***exp_settings***. Almost all functions require one of these structures to be inserted. The first, unsurprisingly, is coded so as to make a single structure that contains all collected data. The second structure contains all the settings that are required when using BECHAMEL - there are very few fixed values in all of the scripts and functions in the toolbox, so you can customize a great deal about the experiment by editing this structure.\
 The idea behind these structures is to be as comprehensive as possible, so that only few specifications are required as input to most functions - this keeps things oversightly. Below, more elaborate information about these two structures is given.
 
 Most BECHAMEL functions that have the purpose of presenting something on screen, produce the variable _**exitflag**_. Its default value is 0, but when equal to 1, the ESCAPE key was pressed and the experiment must be terminated. You want termination to happen properly, which means: _**AllData**_ is saved, the Psychtoolbox screen is closed, and any connected hardware (e.g., the eyetracker) is shut down. For this purpose, enter the following line of code after each time you call a presentation function:
@@ -19,6 +21,34 @@ This structure is created at the beginning of the experiment and should have the
     * ***AllData.triallist*** can be called when presenting moods or emotions if the list of affective stimuli is predefined, although you can choose to define the stimuli at a trial-by-trial basis, too. 
     * ***AllData.triallist*** can also be called by the choice trial generation functions, `BEC_OnlineTrialGeneration` and `BEC_OnlineTrialGeneration_VBA` if the order of choice trials to be presented is predefined, but if it is not, an algorithm inside these functions will present each subsequent choice trial automatically in a fully counterbalanced manner.
 
-See the example code below from `BEC_Master_Mood` for a convenient way of creating and saving the ***AllData*** structure when you start your experiment.
+See the example code below for a convenient way of creating and saving the ***AllData*** structure when you start your experiment.
 
-https://github.com/MBB-team/BECHAMEL/blob/5f549a835755f12b8b2243a06c89d2c0d51980c5/BEC_Master_Mood.m#L9-L27
+>     %Start the experiment from the beginning, or at an arbitrary point. This depends on whether AllData exists.
+>         if ~exist('AllData','var') %Make new dataset
+>             AllData = struct; %Data structure
+>             AllData.exp_settings = BEC_Settings; %Settings structure
+>             AllData.initials = input('Initials: ','s'); %Participant data
+>             savename = [AllData.initials '_' datestr(clock,30)]; %Directory name where the dataset will be saved
+>             AllData.savedir = [exp_settings.datadir filesep savename]; %Path of the directory where the data will be saved      
+>             mkdir(exp_settings.datadir,savename); %Create the directory where the data will be stored
+>             disp('Dataset and directory created.')
+>         else %A dataset already exists
+>             clearvars -except AllData %Keep only the data structure
+>         end
+
+### The ***exp_settings*** structure
+
+This structure is produced by calling `exp_settings = BEC_Settings`. It contains almost all settings that you'll need, and more. If you want to modify anything, you just have to scroll to the section that is relevant for your present purposes and make the changes there.\
+The sections are:
+* **Setup**: (please leave untouched)
+* **Directories**: defaults for the directories that contain stimuli and experiment data. Modifying is not recommended.
+* **Graphics defaults**: allows you to set the fonts and colors. Current default settings are optimized testing in PRISME.
+* **Choice screen configuration**: please verify that these settings are suited for your experiment.
+    * _Cost and reward features_: select the fixed reward and fixed loss (in euros), and the maximum cost level for each of the 4 choice types. These values are associated with the costly choice option. The current defaults have have been successful for modelling economic discounting in the PRISME population in multiple studies.
+    * Timings: choose the minimum and maximum response time, the time during which the selected choice is shown (confirmed) on screen, and the [min max] fixation time between choices, between which a jittered value will be drawn.
+    * Choice screen visual parameters: here, all the visual features of the choice screen are constrained, mostly as "rects" with the idiosyncrasies of Psychtoolbox (i.e. _[x1 y1 x2 y2]_ with the origin in the top left corner). Note especially the variable called _costbox_, which is an imaginary rectangular box within which the costs are visualized on screen.
+* **Choice trial generation settings**: please verify that these settings are suited for your experiment.
+    * _Choice triallist creation settings_: these are the settings that were used in `BEC_MakeTriallist_Mood`. If you make your own trial list function, make a decision about which choice types you wish to include.
+    * _Example choice trials_: 12 suggested choices that would give a participant a good impression of the range of costs/rewards in the experiment.
+    * _Online trial generation_: please verify that these settings are suited for your experiment, if you are using the online trial generation procedure.
+        - qwerty
