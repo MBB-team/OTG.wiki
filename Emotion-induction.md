@@ -38,14 +38,12 @@ In ***exp_settings.trialgen_emotions***, you can set all the values that are rel
 * choices_per_induction = 6;   %number of choices following each induction
 
 ### Emotion presentation settings
-*     % Timings
-*     % Indices
-*     % Examples at the beginning of the experiment (for example vignettes, see below)
-*     % Music (1-5)
-*         exp_settings.Emostimuli.HappyMusic
-*         exp_settings.Emostimuli.SadMusic
-*     % Instruction slides (example)
-*     % Vignettes (1-20)  
+* Timings
+* Indices
+* Examples at the beginning of the experiment (for example vignettes, see below)
+* Music (1-5)
+* Instruction slides (example)
+* Vignettes (1-20)  
 
 ### Example code
 The script `BEC_Master_Emotion` gives an example of an emotion induction experiment.\
