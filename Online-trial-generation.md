@@ -24,7 +24,12 @@ There are three very notable reasons why online trial generation can be a very v
 3. **You want to account for fluctuations in choice behavior**. This is particularly relevant if you are interested in mood fluctuations, or if you are testing changes in hormone levels that might be related to changes in decision-making. The model will keep updating and as the "state" of the participant slowly changes, so will the model. To make the experiment maximally sensitive, you can make an estimation of the "slowness" of the participant's state changes, translating it into the amount of trials that the model must take into account. For example, by setting `exp_settings.OTG.max_n_inv = 20`, the algorithm only takes the 20 most recent choices into account (note that this setting does not apply to calibrations).
 
 ### Functions in BECHAMEL
-The key function in BECHAMEL for online trial generation is `BEC_OnlineTrialGeneration_VBA`. This function is made to present one choice at the time, so you want to put it inside a loop (see the simulation demo below). The function is highly automated and you only have the minimum to control.
+
+The key function in BECHAMEL for online trial generation is `BEC_OnlineTrialGeneration_VBA`. This function is made to present one choice at the time, so you want to put it inside a loop (see the simulation demo below). The function is highly automated and you only have the minimum to control. You do not need to include a _trialinfo_ structure or the _exp_settings_ structure in AllData. You do not even need to provide a _triallist_ structure that dictates the sequence of choice types (although you can, of course) - if you leave it to the algorithm, it will ensure that the order of the specified choice types (say, types 1,2,3, and 4) is randomized within each block of 4 choices, whilst guaranteeing that no 2 subsequent choices are of the same type (i.e., the last trial of the previous block is of a different type than the first of the next block). In other words, if you let the algorithm sample the choice types, the order should be randomized in a counterbalanced manner.\
+Have a look at the _%% Get necessary input_ section on top of the script to see how the inputs to the algorithm are organized, and which ones you can provide yourself if you wish.
+
+There is an equivalent of this function called `BEC_OnlineTrialGeneration` that is also Bayesian but does _not_ use VBA. The reason for this is that our online trial generation procedure is to be applied to a smartphone app tracking mood fluctuations. We therefore did the modelling using a Gauss-Newton algorithm, a simplistic version of what VBA does. Due to its simplicity, it does sometimes not converge, in which case it applies a heuristic to generate the next trial. In _exp_settings.OTG_, all settings that have "[G-N]" commented behind it, pertain only to this version of the function.\
+For calibrations using an online trial generation procedure, there is the `BEC_Calibration` function (which does use VBA).
 
 ### Demonstration
 
@@ -34,8 +39,10 @@ Keeping all of the default settings in `BEC_Settings`, you can quickly simulate 
 >     for trial = 1:100
 >         AllData = BEC_OnlineTrialGeneration_VBA(AllData);
 >     end
-Of course, you can exert a bit more control over the simulations by adjusting the ***exp_settings.OTG*** subfields from `BEC_Settings`. Have a look at the related section on the ***Getting Started*** page to see which sections must be adjusted to your experimental needs, and which are better left untouched.
+Of course, you can exert a bit more control over the simulations by adjusting the first lines of the functions (see _AllData.sim_), where you can choose the choice type and which model to simulate. You can also adjust the specifics of the algorithm by editing the simulation settings structure _OTG_settings_ - this is the equivalent of the ***exp_settings.OTG*** subfield from `BEC_Settings` (with defaults for experimentation). Have a look at the choice trial generation [section on the ***Getting Started*** page](https://github.com/MBB-team/BECHAMEL/wiki/Getting-Started#the-exp_settings-structure) to see which sections must be adjusted to your experimental needs, and which are better left untouched.
+
+[[https://github.com/MBB-team/BECHAMEL/blob/master/Stimuli/OTG_agnosticmodel_demo.png|alt=OTG_agnosticmodel_demo]]
+
+In this visualization of the simulation, you can see on the top left the current fitted indifference curve, the "true" indifference curve used for simulations, and the prior indifference curve that is the population average from a previous study. The colored background expresses the probability-of-indifference in the sampling grid. The top right figure shows the recent history of presented choices (it shows only the choices that are taken into account for modelling). The bottom left figure shows how the probability-of-indifference grid, when summed per cost level and normalized, forms a probability density function that is used to sample each next choice's cost level.
 
 **Calibrations** can also be easily demonstrated. Run `BEC_Demo_Calibration` and see how the online trial generation procedure fits the model to your own choices.
-
-OTG_agnosticmodel_demo
