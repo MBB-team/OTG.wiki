@@ -1,7 +1,9 @@
+### _Developer's note_
 _Note [January 2021]: this toolbox and its wiki are under construction!_
 _To do list for BECHAMEL:_
 * _Change the delay visualization._
 * _Make a verbose version of the choices (similar to the example trial)._
+
 _**Once this is done, a standalone version of BECHAMEL will go online that should be fully functional. At some later point, the extra features below will be added**._
 * _Implement eyetracking (setting markers and "scenes", Eyetribe calibration, data saving)_
 * _Implement touchscreen compatibility for PRISME touchscreen computers, and Microsoft Surface (probably)_
