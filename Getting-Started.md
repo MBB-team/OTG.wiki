@@ -64,6 +64,6 @@ The sections are:
 
 * **Trail generation settings for emotions or moods studies**: these settings are specific to the trial generation of the incidental emotions experiment and the mood induction experiment (and their _triallist_ functions). See the corresponding pages for specifics: [emotion experiments](https://github.com/MBB-team/BECHAMEL/wiki/Emotion-induction) and mood experiments.
 
-* **Mood stimuli**: these settings are specific to the presentation of mood induction stimuli.
+* **Mood stimuli**: these settings are specific to the presentation of mood induction stimuli. See the [corresponding page](https://github.com/MBB-team/BECHAMEL/wiki/Mood-induction) for specifics.
 
 * **Emotion stimuli**: these settings are specific to the presentation of emotion induction stimuli. See the [corresponding page](https://github.com/MBB-team/BECHAMEL/wiki/Emotion-induction) for specifics.
