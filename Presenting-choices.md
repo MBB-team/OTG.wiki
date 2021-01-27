@@ -16,7 +16,7 @@ The uncostly option is _smaller and sooner_, and is referred to in BECHAMEL with
 Similarly, the costly option is _larger and later_, and is referred to in BECHAMEL with the prefix or suffix "SS", even if the cost in question is not delay. So, the variable _LLCost_ is the cost level, expressed as a value between 0 and 1 (a normalized value between zero cost and the maximum cost level), and the larger reward is the variable _LLReward_ which always takes on the value 1 (for 100%).\
 An individual choice can be plotted as a dot with _LLCost_ on the x-axis, and _SSReward_ on the y-axis, as the other two features of the choice are fixed and thus left implicit (i.e., _LLReward = 1_ and _SSCost = 0_):
 
-[[https://github.com/MBB-team/BECHAMEL/blob/master/Stimuli/choices.PNG|alt=choices]]
+[[https://github.com/MBB-team/BECHAMEL/blob/master/Stimuli/choices.png|alt=choices]]
 
 Each individual has their own _indifference curve_ that describes for which cost levels of the costly option, there is an equivalent uncostly option of which the smaller reward has the same subjective value. _SS_ choices are found above the indifference curve, _LL_ choices are found below the indifference curve.
  
@@ -47,34 +47,34 @@ We chose to present the choices with a visualization of the costs, rather than a
 
 **Delay: example trial**
 
-[[https://github.com/MBB-team/BECHAMEL/blob/master/Stimuli/choice_delay_example.PNG|alt=choice_delay_example]]
+[[https://github.com/MBB-team/BECHAMEL/blob/master/Stimuli/choice_delay_example.png|alt=choice_delay_example]]
 
 **Delay: test trial**
 
-[[https://github.com/MBB-team/BECHAMEL/blob/master/Stimuli/choice_delay.PNG|alt=choice_delay]]
+[[https://github.com/MBB-team/BECHAMEL/blob/master/Stimuli/choice_delay.png|alt=choice_delay]]
 
 **Risk: example trial**
 
-[[https://github.com/MBB-team/BECHAMEL/blob/master/Stimuli/choice_risk_example.PNG|alt=choice_risk_example]]
+[[https://github.com/MBB-team/BECHAMEL/blob/master/Stimuli/choice_risk_example.png|alt=choice_risk_example]]
 
 **Risk: test trial**
 
-[[https://github.com/MBB-team/BECHAMEL/blob/master/Stimuli/choice_risk.PNG|alt=choice_risk]]
+[[https://github.com/MBB-team/BECHAMEL/blob/master/Stimuli/choice_risk.png|alt=choice_risk]]
 
 **Physical effort: example trial**
 
-[[https://github.com/MBB-team/BECHAMEL/blob/master/Stimuli/choice_physicaleffort_example.PNG|alt=choice_physicaleffort_example]]
+[[https://github.com/MBB-team/BECHAMEL/blob/master/Stimuli/choice_physicaleffort_example.png|alt=choice_physicaleffort_example]]
 
 **Physical effort: test trial**
 
-[[https://github.com/MBB-team/BECHAMEL/blob/master/Stimuli/choice_physicaleffort.PNG|alt=choice_physicaleffort]]
+[[https://github.com/MBB-team/BECHAMEL/blob/master/Stimuli/choice_physicaleffort.png|alt=choice_physicaleffort]]
 
 **Mental effort: example trial**
 
-[[https://github.com/MBB-team/BECHAMEL/blob/master/Stimuli/choice_mentaleffort_example.PNG|alt=choice_mentaleffort_example]]
+[[https://github.com/MBB-team/BECHAMEL/blob/master/Stimuli/choice_mentaleffort_example.png|alt=choice_mentaleffort_example]]
 
 **Mental effort: test trial**
 
-[[https://github.com/MBB-team/BECHAMEL/blob/master/Stimuli/choice_mentaleffort.PNG|alt=choice_mentaleffort]]
+[[https://github.com/MBB-team/BECHAMEL/blob/master/Stimuli/choice_mentaleffort.png|alt=choice_mentaleffort]]
 
 
