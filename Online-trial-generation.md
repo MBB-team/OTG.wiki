@@ -7,20 +7,35 @@ The **problem** with this "online" approach to presenting trials, though, is tha
 
 ### Online trial generation with BECHAMEL
 
-We have created an online trial generation algorithm that does **not** require to commit to a predefined model. Instead, the indifference curve that is iteratively approached, can take on any shape by approximation. It does so by dividing the cost sampling space for the costly option into 5 bins. It then simply fits a linear model with a slope and an intercept to the trials from each bin, with the constraint that the lines from each section must meet each other at the section edges. This is guaranteed by defining the value of a given bin's intercept to be equal to the previous bin's uncostly reward level at the upper bound of the cost spectrum, except for the first bin, where the intercept is a free parameter. Thus, there are only 6 parameters to fit in total.\
+We have created an online trial generation algorithm that does **not** require to commit to a predefined model. Instead, the indifference curve that is iteratively approached, can take on any shape by approximation. It does so by dividing the cost sampling space for the costly option into 5 bins. It then simply fits a linear model with a slope and an intercept to the trials from each bin, with the constraint that the lines from each section must meet each other at the section edges. This is guaranteed by defining the value of a given bin's intercept to be equal to the previous bin's uncostly reward level at the upper bound of the cost spectrum, except for the first bin, where the intercept is a free parameter. Thus, there are only 6 parameters to fit in total.
+
 The result is a procedure that is agnostic from the point of view of the participants' individual value function, but that approaches this value function's indifference curve as quickly and accurately as possible. It does so by presenting choices of which the uncostly option's reward is at the current estimate of the indifference curve of the given bin. The cost level for each trial is drawn randomly from a probability density function (PDF) that is obtained by summing up, per cost level, the probability-of-indifference at every point of a 2D LLCost/SSReward grid. At cost levels where there is definitely no indifference curve to be found (because the option value for those cost levels are negative) will have low values on the PDF and are less likely to be featured in newly sampled choices (although it is not impossible, which ensures that the sampling space is too confined for the participant to believe that this is a "fair" experiment).
 
-OTG_agnosticmodel
+[[https://github.com/MBB-team/BECHAMEL/blob/master/Stimuli/OTG_agnosticmodel.png|alt=OTG_agnosticmodel]]
+
+### Applications of online trial generation
+
+There are three very notable reasons why online trial generation can be a very valuable addition to your experiment:
+
+1. **You want to do a choice calibration**. Starting off with an agnostic prior (the indifference curve is a straight line across the cost/reward grid), you want to estimate your participant's indifference curve, and make a trial list of choices to be presented in your main experiment based on that estimation. This allows you to present your trials in a counterbalanced, but informed manner. Simulations have shown that you will get a decent impression of participants' indifference curves after only 20 trials, but the estimate obviously improves with more trials. Roeland Heerema's past experiments featured 60.
+
+2. **You want rapid phenotyping**. Some participants, typically patients, do not have much time to be tested, and you want your impression of their choice behavior to be as good as possible, as quickly as possible. Online trial generation is probably your best guess and the current default settings are set such that the algorithm will find the indifference curve quickly (by assuming an inverse choice temperature of 5 - this was the population average from a past study - thereby not accounting for too much noise) and accurately (the prior variance of the parameters is set to 2, which was found to be high enough to allow flexible updating without adjusting too much after each choice).
+
+3. **You want to account for fluctuations in choice behavior**. This is particularly relevant if you are interested in mood fluctuations, or if you are testing changes in hormone levels that might be related to changes in decision-making. The model will keep updating and as the "state" of the participant slowly changes, so will the model. To make the experiment maximally sensitive, you can make an estimation of the "slowness" of the participant's state changes, translating it into the amount of trials that the model must take into account. For example, by setting `exp_settings.OTG.max_n_inv = 20`, the algorithm only takes the 20 most recent choices into account (note that this setting does not apply to calibrations).
 
 ### Functions in BECHAMEL
-The key function in BECHAMEL for online trial generation is `BEC_OnlineTrialGeneration_VBA`. This function is made to present 
+The key function in BECHAMEL for online trial generation is `BEC_OnlineTrialGeneration_VBA`. This function is made to present one choice at the time, so you want to put it inside a loop (see the simulation demo below). The function is highly automated and you only have the minimum to control.
 
-### Demo: simulation
+### Demonstration
+
+**Simulations** are made easy by leaving the Psychtoolbox _window_ empty.\
 Keeping all of the default settings in `BEC_Settings`, you can quickly simulate 100 trials of the online trial generation procedure as follows:
 >     AllData = struct;
 >     for trial = 1:100
 >         AllData = BEC_OnlineTrialGeneration_VBA(AllData);
 >     end
-You can also run `BEC_Demo_Calibration` and see how the online trial generation procedure fits the model to your own choices.
+Of course, you can exert a bit more control over the simulations by adjusting the ***exp_settings.OTG*** subfields from `BEC_Settings`. Have a look at the related section on the ***Getting Started*** page to see which sections must be adjusted to your experimental needs, and which are better left untouched.
+
+**Calibrations** can also be easily demonstrated. Run `BEC_Demo_Calibration` and see how the online trial generation procedure fits the model to your own choices.
 
 OTG_agnosticmodel_demo
