@@ -9,21 +9,21 @@ The vignette stimuli can be found in the ***Emotion stimuli*** section of `BEC_S
 Below are a the functions that should meet most users' purposes, presented in a chronological order of how they would likely be used during the experiment.
 
 * **"Wash out"** any prior emotional state by telling participants to relax and clear their mind.
-> `BEC_Washout(window,AllData);`
+>     BEC_Washout(window,AllData);
 
 * **Emotion induction**: after a fixation cross, present the vignette and, if specified, the music. If _induction_ is an integer trial number, this function presents the stimulus that is specified in the corresponding trial from **_AllData.triallist_**. Alternatively, you can specify the vignette and music stimuli yourself, in which case _induction_ is a structure.
-> `[exitflag,AllData,player] = BEC_EmotionInduction(window,induction,AllData);`
+>     [exitflag,AllData,player] = BEC_EmotionInduction(window,induction,AllData);
 
 * **Preliminary termination**. Note that is good practice in BECHAMEL to allow the experiment to be terminated by pressing the ESCAPE key, in which case _exitflag = 1_. By calling `BEC_ExitExperiment(AllData)`, you make sure all is properly saved (data), closed (Psychtoolbox windows), and terminated (connected hardware, e.g. the eyetracker) when you close.
-> `if exitflag; BEC_ExitExperiment(AllData); return; end %Terminate experiment`
+>     if exitflag; BEC_ExitExperiment(AllData); return; end %Terminate experiment
 
 * (You can now present your task, e.g. in order to present one economic choice:)
-> `[trialoutput,exitflag] = BEC_ShowChoice(window,AllData.exp_settings,trialinput);`
+>     [trialoutput,exitflag] = BEC_ShowChoice(window,AllData.exp_settings,trialinput);
 
 * **Stop the music** at any time with the command `clear player`. Note that the variable _player_ is outputted by the emotion induction script and that music is presented using Matlab's own sound player code, i.e. _NOT_ using the sound playing functions from the Psychtoolbox. The reason for this is that these Psychtoolbox functions persistently yet unpredictably gave very deep errors on the Windows computers from the PRISME classroom.
 
 * **Rate the emotional state**. The current default is that when asked to rate one's emotions, the participant evaluates feelings of _happiness_, _sadness_, and _curiosity_. Upon presenting the screen, the cursor becomes active and follows movements of the mouse. A level of affect is selected by clicking on the cursor. The participant is then prompted with two buttons allowing to select to confirm or correct the given ratings.
-> `[RateHappy,RateSad,RateCurious] = BEC_RateEmotion(window,AllData);`
+>     [RateHappy,RateSad,RateCurious] = BEC_RateEmotion(window,AllData);
 
 ### Emotion trial generation settings
 In ***exp_settings.trialgen_emotions***, you can set all the values that are relevant to your emotion induction experiment:
