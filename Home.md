@@ -15,6 +15,6 @@ As of 2021, this wiki is online. Should the information on this wiki not suffice
 ### How this wiki is organized
 The first page to read is _**[Getting Started](https://github.com/MBB-team/BECHAMEL/wiki/Getting-Started)**_, which explains the main logic behind the toolbox and its functions and settings.\
 Apart from that, there will be dedicated pages to the main uses of BECHAMEL, which can be grouped into three categories:
-* Emotion or mood inductions
 * Decision-making: how to present a choice and how to apply online trial generation (notably, in a calibration)
+* Emotion or mood inductions
 * Other useful functions
