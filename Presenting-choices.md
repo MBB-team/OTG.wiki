@@ -37,6 +37,11 @@ In the example script `BEC_Master_Mood`, the data of all trials are gathered in 
 >         AllData.trialinfo(choicetrial) = trialoutput;
 >     end
 
+There are a number of different functions in the BECHAMEL toolbox called to present the choices. This is how they work:
+* `BEC_ShowChoice` is the function that you call and that prepares, presents, and stores the choice.
+    * `BEC_DrawChoiceScreen` is literally a drawing function; it puts all the text and graphics on screen for any choice type. It also selects which cost is being drawn, which is done by either of the following auxiliary functions:
+        * `BEC_DrawDelayCost`, `BEC_DrawRiskCost`, `BEC_DrawPhysicalEffortCost`,`BEC_DrawMentalEffortCost`. The bilateral cost visualization is put on screen.
+
 ### Visualizing the costs
 We chose to present the choices with a visualization of the costs, rather than a number on screen. The reward, in euros, is still shown as a number rounded to multiples of 0.10€. When _trialinput.Example = 1_, there is more accompanying text on screen; otherwise, only the visualized costs and rewards are on screen. To represent the cost level, a red shaded area in a symbolic representation of the cost was chosen.
 
