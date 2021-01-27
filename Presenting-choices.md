@@ -41,27 +41,35 @@ In the example script `BEC_Master_Mood`, the data of all trials are gathered in 
 We chose to present the choices with a visualization of the costs, rather than a number on screen. The reward, in euros, is still shown as a number rounded to multiples of 0.10€. When _trialinput.Example = 1_, there is more accompanying text on screen; otherwise, only the visualized costs and rewards are on screen. To represent the cost level, a red shaded area in a symbolic representation of the cost was chosen.
 
 **Delay: example trial**
+
 [[https://github.com/MBB-team/BECHAMEL/blob/master/Stimuli/choice_delay_example.PNG|alt=choice_delay_example]]
 
 **Delay: test trial**
+
 [[https://github.com/MBB-team/BECHAMEL/blob/master/Stimuli/choice_delay.PNG|alt=choice_delay]]
 
 **Risk: example trial**
+
 [[https://github.com/MBB-team/BECHAMEL/blob/master/Stimuli/choice_risk_example.PNG|alt=choice_risk_example]]
 
 **Risk: test trial**
+
 [[https://github.com/MBB-team/BECHAMEL/blob/master/Stimuli/choice_risk.PNG|alt=choice_risk]]
 
 **Physical effort: example trial**
+
 [[https://github.com/MBB-team/BECHAMEL/blob/master/Stimuli/choice_physicaleffort_example.PNG|alt=choice_physicaleffort_example]]
 
 **Physical effort: test trial**
+
 [[https://github.com/MBB-team/BECHAMEL/blob/master/Stimuli/choice_physicaleffort.PNG|alt=choice_physicaleffort]]
 
 **Mental effort: example trial**
+
 [[https://github.com/MBB-team/BECHAMEL/blob/master/Stimuli/choice_mentaleffort_example.PNG|alt=choice_mentaleffort_example]]
 
 **Mental effort: test trial**
+
 [[https://github.com/MBB-team/BECHAMEL/blob/master/Stimuli/choice_mentaleffort.PNG|alt=choice_mentaleffort]]
 
 
