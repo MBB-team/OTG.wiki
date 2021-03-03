@@ -55,7 +55,7 @@ The sections are:
     * _Choice triallist creation settings_: (optional) these are the settings that were used in `BEC_MakeTriallist_Mood`. If you make your own trial list function, make a decision about which choice types you wish to include.
     * _Example choice trials_: 12 suggested choices that would give a participant a good impression of the range of costs/rewards in the experiment.
     * _Online trial generation_: please verify that these settings are suited for your experiment, if you are using the online trial generation procedure.
-        - _Choice types_: specify the choice types and their names that you want to include
+        - _Choice types_: specify the choice types that you want to include, but leave the names untouched (e.g., if you want to include choice types 1, 2, and 4, the four type names must be untouched.)
         - _Sampling grid_: (please leave untouched - the current default is to bin the cost spectrum, which consists of 50 cost levels, into 5 bins and to fit the value function as broken down into 5 linear segments)
         - _Parameter settings_: (please leave untouched, these settings are optimized for model fitting - see the dedicated page of the algorithm for more information)
         - _Calibration settings_: these settings are only useful if you have a choice calibration phase in your experiment. Agnostic priors are specified here, as well as the number of calibration trials and four burn trials (these are optional, can be set empty: _[ ]_).
