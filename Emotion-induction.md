@@ -2,7 +2,8 @@
 
 BECHAMEL contains the scripts and stimuli to induce emotions according to the experiments of Roeland Heerema.
 The idea is simple: present a combination of a text vignette and a piece of music for a given amount of time, and then go on to present a follow-up task. This task can be anything that you're interested in, but in the BECHAMEL context it is economic decisions. In order to enhance the likelihood of emotional spillover, the music keeps on playing after the vignette has disappeared off screen, until you turn it off.
-The vignette stimuli can be found in the ***Emotion stimuli*** section of `BEC_Settings`. The music stimuli are in the ***Stimuli*** subfolder of the toolbox.
+The vignette stimuli can be found in the ***Emotion stimuli*** section of `BEC_Settings`. The music stimuli are in the ***Stimuli*** subfolder of the toolbox.\
+The script `BEC_Master_Emotion` was used in a 30-minute version of an experiment featuring incidental emotion induction and 2D economic choice. It gives a good indication of how BECHAMEL can be used.
 
 ### Main functions from the toolbox
 
@@ -22,8 +23,8 @@ Below are a the functions that should meet most users' purposes, presented in a 
 
 * **Stop the music** at any time with the command `clear player`. Note that the variable _player_ is outputted by the emotion induction script and that music is presented using Matlab's own sound player code, i.e. _NOT_ using the sound playing functions from the Psychtoolbox. The reason for this is that these Psychtoolbox functions persistently yet unpredictably gave very deep errors on the Windows computers from the PRISME classroom.
 
-* **Rate the emotional state**. The current default is that when asked to rate one's emotions, the participant evaluates feelings of _happiness_, _sadness_, and _curiosity_. Upon presenting the screen, the cursor becomes active and follows movements of the mouse. A level of affect is selected by clicking on the cursor. The participant is then prompted with two buttons allowing to select to confirm or correct the given ratings.
->     [RateHappy,RateSad,RateCurious] = BEC_RateEmotion(window,AllData);
+* **Rate the emotional state**. The function `BEC_RateEmotion` will present a rating screen - in the case of emotion experiments, enter _'emotions'_ as the third input argument. It will prompt the participant to evaluate feelings of _happiness_, _sadness_, and _curiosity_. Upon presenting the screen, the slider becomes active and follows movements of the mouse in an intuitive fashion. A rating is confirmed by clicking on "OK". The following cursur then becomes active, but past ratings can still be altered. This function is functional both for a physical mouse as well as on tactile screens.
+>     [Ratings,timings,exitflag] = BEC_RateEmotion(window,AllData,which_rating)
 
 ### Emotion trial generation settings
 In ***exp_settings.trialgen_emotions***, you can set all the values that are relevant to your emotion induction experiment:
