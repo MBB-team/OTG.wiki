@@ -1,11 +1,11 @@
 ### The logic of BECHAMEL
 
-The easiest way to get started is by having a look at the example master script `BEC_Master_Mood`. Throughout this wiki, the nomenclature and function usage from that example script will be used.
+The easiest way to get started is by having a look at the example master scripts `BEC_Master_Mood` and `BEC_Master_Emotion`. Throughout this wiki, the nomenclature and function usage from that example script will be used.
 
 In BECHAMEL, you will find two structures that are constantly referred to: ***AllData*** and ***exp_settings***. Almost all functions require one of these structures to be inserted. The first, unsurprisingly, is coded so as to make a single structure that contains all collected data. The second structure contains all the settings that are required when using BECHAMEL - there are very few fixed values in all of the scripts and functions in the toolbox, so you can customize a great deal about the experiment by editing this structure. Make sure you browse through the settings and see if the defaults are suited for your experiment.\
 The idea behind these structures is to be as comprehensive as possible, so that only few specifications are required as input to most functions in the toolbox - this keeps things oversightly. Below, more elaborate information about these two structures is given.
 
-Most BECHAMEL functions that have the purpose of presenting something on screen, produce the variable _**exitflag**_. Its default value is 0, but when equal to 1, the ESCAPE key was pressed and the experiment must be terminated. You want termination to happen properly, which means: _**AllData**_ is saved, the Psychtoolbox screen is closed, and any connected hardware (e.g., the eyetracker) is shut down. For this purpose, enter the following line of code after each time you call a presentation function:
+The BECHAMEL functions that have the purpose of presenting something on screen, produce the variable _**exitflag**_. Its default value is 0, but when equal to 1, the ESCAPE key was pressed and the experiment must be terminated. You want termination to happen properly, which means: _**AllData**_ is saved, the Psychtoolbox screen is closed, and any connected hardware (e.g., the eyetracker) is shut down. For this purpose, enter the following line of code after each time you call a presentation function:
 > `if exitflag; BEC_ExitExperiment(AllData); return; end` 
 
 It is good practice to do this systematically, to make sure you do not lose any data when the experiment needs to be ended prematurely.
@@ -44,12 +44,12 @@ The sections are:
 
 * **Directories**: defaults for the directories that contain stimuli and experiment data. Modifying is not recommended.
 
-* **Graphics defaults**: allows you to set the fonts and colors. Current default settings are optimized testing in PRISME.
+* **Graphics defaults**: allows you to set the fonts and colors. Current default settings are optimized testing in PRISME. You will most likely want to make your fonts appear larger when using the MS Windows Surface Pro (which has a higher PPI).
 
-* **Choice screen configuration**: please verify that these settings are suited for your experiment.
+* **Choice screen configuration**: please verify that these settings are suited for your experiment. 
     * _Cost and reward features_: select the fixed reward and fixed loss (in euros), and the maximum cost level for each of the 4 choice types. These values are associated with the costly choice option. The current defaults have have been successful for modelling economic discounting in the PRISME population in multiple studies.
     * _Timings_: choose the minimum and maximum response time, the time during which the selected choice is shown (confirmed) on screen, and the [min max] fixation time between choices, between which a jittered value will be drawn.
-    * _Choice screen visual parameters_: here, all the visual features of the choice screen are constrained, mostly as "rects" with the idiosyncrasies of Psychtoolbox (i.e. _[x1 y1 x2 y2]_ with the origin in the top left corner). Note especially the variable called _costbox_, which is an imaginary rectangular box within which the costs are visualized on screen. 
+    * _Choice screen visual parameters_: here, all the visual features of the choice screen are constrained, mostly as "rects" with the idiosyncrasies of Psychtoolbox (i.e. _[x1 y1 x2 y2]_ with the origin in the top left corner). Note especially the variable called _costbox_, which is an imaginary rectangular box within which the costs are visualized on screen. Again, default settings are optimized for PRISME, but when using a laptop or a Windows Surface for example, consider making the cost box larger.
 
 * **Choice trial generation settings**: please verify that these settings are suited for your experiment.
     * _Choice triallist creation settings_: (optional) these are the settings that were used in `BEC_MakeTriallist_Mood`. If you make your own trial list function, make a decision about which choice types you wish to include.
