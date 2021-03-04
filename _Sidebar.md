@@ -6,4 +6,5 @@
 * ### [Choice calibration](https://github.com/MBB-team/BECHAMEL/wiki/Choice-calibration)
 * ### [Emotion induction](https://github.com/MBB-team/BECHAMEL/wiki/Emotion-induction)
 * ### [Mood induction](https://github.com/MBB-team/BECHAMEL/wiki/Mood-induction)
+* ### [Plugins and timing](https://github.com/MBB-team/BECHAMEL/wiki/Plugins-and-timing)
 * ### [Useful functions](https://github.com/MBB-team/BECHAMEL/wiki/Useful-functions)
