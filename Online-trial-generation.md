@@ -33,7 +33,9 @@ For calibrations using an online trial generation procedure, there is the `BEC_C
 
 ### Demonstration
 
-**Simulations** are made easy by leaving the Psychtoolbox _window_ empty.\
+**Try out** the online trial generation procedure for yourself with `BEC_Demo_Multisession`. This experiment lets you do short decision-making sessions. In each session, the trial generation is based on the model posteriors from the previous session (or on the population average model parameters in the first session). **Calibrations** can also be easily demonstrated. Run `BEC_Demo_Calibration` and see how the online trial generation procedure fits the model to your own choices.
+
+**Simulations** are made easy by leaving the Psychtoolbox _window_ empty when looping through the trial generation function.\
 Keeping all of the default settings in `BEC_Settings`, you can quickly simulate 100 trials of the online trial generation procedure as follows:
 >     AllData = struct;
 >     for trial = 1:100
@@ -42,6 +44,5 @@ Keeping all of the default settings in `BEC_Settings`, you can quickly simulate 
 Of course, you can exert a bit more control over the simulations by adjusting the first lines of the functions (see _AllData.sim_), where you can choose the choice type and which model to simulate. You can also adjust the specifics of the algorithm by editing the simulation settings structure _OTG_settings_ - this is the equivalent of the ***exp_settings.OTG*** subfield from `BEC_Settings` (with defaults for experimentation). Have a look at the choice trial generation [section on the ***Getting Started*** page](https://github.com/MBB-team/BECHAMEL/wiki/Getting-Started#the-exp_settings-structure) to see which sections must be adjusted to your experimental needs, and which are better left untouched.
 
 [[https://github.com/MBB-team/BECHAMEL/blob/master/Stimuli/OTG_agnosticmodel_demo.png|alt=OTG_agnosticmodel_demo]]
-In this visualization of the simulation, you can see on the top left the current fitted indifference curve, the "true" indifference curve used for simulations, and the prior indifference curve that is the population average from a previous study. The colored background expresses the probability-of-indifference in the sampling grid. The top right figure shows the recent history of presented choices (it shows only the choices that are taken into account for modelling). The bottom left figure shows how the probability-of-indifference grid, when summed per cost level and normalized, forms a probability density function that is used to sample each next choice's cost level.
 
-**Calibrations** can also be easily demonstrated. Run `BEC_Demo_Calibration` and see how the online trial generation procedure fits the model to your own choices.
+In this visualization of the simulation, you can see on the top left the current fitted indifference curve, the "true" indifference curve used for simulations, and the prior indifference curve that is the population average from a previous study. The colored background expresses the probability-of-indifference in the sampling grid. The top right figure shows the recent history of presented choices (it shows only the choices that are taken into account for modelling). The bottom left figure shows how the probability-of-indifference grid, when summed per cost level and normalized, forms a probability density function that is used to sample each next choice's cost level.
