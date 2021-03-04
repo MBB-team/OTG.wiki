@@ -43,7 +43,8 @@ There are a number of different functions in the BECHAMEL toolbox called to pres
         * `BEC_DrawDelayCost`, `BEC_DrawRiskCost`, `BEC_DrawPhysicalEffortCost`,`BEC_DrawMentalEffortCost`. The bilateral cost visualization is put on screen.
 
 ### Visualizing the costs
-We chose to present the choices with a visualization of the costs, rather than a number on screen. The logic was that this would hopefully reduce heuristic decision-making (e.g., _"I reject any risk >40%"_). The reward, in euros, is still shown as a number rounded to multiples of 0.10€. When _trialinput.Example = 1_, there is more accompanying text on screen; otherwise, only the visualized costs and rewards are on screen. To represent the cost level, a red shaded area in a symbolic representation of the cost was chosen.
+We chose to present the choices with a visualization of the costs, rather than a number on screen. The logic was that this would hopefully reduce heuristic decision-making (e.g., _"I reject any risk >40%"_). The reward, in euros, is still shown as a number rounded to multiples of 0.10€. When _trialinput.Example = 1_, there is more accompanying text on screen; otherwise, only the visualized costs and rewards are on screen. To represent the cost level, a red shaded area in a symbolic representation of the cost was chosen.\
+(Note: the visualization of delay below is new, it looked different before. The old version can still be found in `BEC_DrawDelayCost2`.)
 
 **Delay: example trial**
 
