@@ -9,6 +9,10 @@ The demo master script `BEC_Master_Mood` makes clear how the different functions
 
 * `BEC_ShowFeedback` tells the participant whether the answer was correct (_feedback = 1_) or incorrect (_feedback = -1_), or whether time ran out (_feedback = 0_). This is done with a positive/negative emoji and a congruent sound. One of the key properties of the mood induction is that this feedback is controlled by the experimenter, such that episodes with a higher rate of positive feedback occur even if the participant gives incorrect answers.
 
+* `BEC_RateEmotion` will present a rating screen - in the case of mood experiments, enter _'mood'_ as the third input argument. It will prompt the participant to evaluate their mood on a scale from _bad mood_ to _good mood_. Upon presenting the screen, the slider becomes active and follows movements of the mouse in an intuitive fashion. A rating is indicated with a click or by dragging the cursor, and confirmed by selecting on "OK".
+>     [Ratings,timings,exitflag] = BEC_RateEmotion(window,AllData,which_rating)
+You can tailor the rating window by altering the settings. For example: 
+
 * `BEC_RateMood` asks the participant how they feel and has their mood rated on a one-dimensional scale. Rating occurs with the **mouse**, which becomes active when this screen is presented, so that the slider on the evaluation scale can follow the mouse. By clicking **on** the slider, the participant selects a mood level. (Note that this may take a few example trials to get used to.) After a mood level has been selected, two buttons appear, allowing the participant to either confirm or correct the indicated mood level. Once the screen disappears, the cursor is hidden again.
 
 * (You can either present your decision task here, or before the mood rating.)
