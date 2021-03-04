@@ -11,11 +11,9 @@ The demo master script `BEC_Master_Mood` makes clear how the different functions
 
 * `BEC_RateEmotion` will present a rating screen - in the case of mood experiments, enter _'mood'_ as the third input argument. It will prompt the participant to evaluate their mood on a scale from _bad mood_ to _good mood_. Upon presenting the screen, the slider becomes active and follows movements of the mouse in an intuitive fashion. A rating is indicated with a click or by dragging the cursor, and confirmed by selecting on "OK".
 >     [Ratings,timings,exitflag] = BEC_RateEmotion(window,AllData,which_rating)
-You can tailor the rating window by altering the settings. In `BEC_Settings`, this has already been done for ratings of happiness (_sad_ to _happy_), fatigue (_very tired_ to _full of energy_), stress (_stressed_ to _relaxed_), pain (_maximal pain_ to _no pain at all_). Fields you can alter are: the question being asked, the text labels at the extremes, and numeric labels at the extremes (or just omit them). If the text labels are gendered (e.g. 'stressé' vs. 'stressée'), enter a 1-row X 2-column cell where the second column is the female declination of the adjective.
+You can tailor the rating window by altering the settings. In `BEC_Settings`, this has already been done for ratings of happiness (_sad_ to _happy_), fatigue (_very tired_ to _full of energy_), stress (_stressed_ to _relaxed_), pain (_maximal pain_ to _no pain at all_). Fields you can alter are: the question being asked, the text labels at the extremes, and numeric labels at the extremes (or just omit them). If the text labels are gendered (e.g. 'stressé' vs. 'stressée'), enter a 1-row X 2-column cell where the second column is the female declination of the adjective.\
+Note that for mood ratings, `BEC_RateMood` can alternatively be used - it is an older function that is functional but less intuitive than `BEC_RateEmotion`, and it is not uniform looking across all devices.
 
-* `BEC_RateMood` can alternatively be used - it is an older function that is functional but less intuitive than `BEC_RateEmotion`.
-
-* (If your experiment features decision-making, you can either present your choice task here, or before the mood rating.)
 
 ### Settings for mood experiments
 In the ***exp_settings*** structure produced by `BEC_Settings`, you can control:
