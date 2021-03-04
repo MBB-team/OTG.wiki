@@ -1,5 +1,5 @@
 ### Start with a demo
-The script `BEC_Demo_Choice` shows how easy it is to put a choice on screen. Fill in a minimal amount of specifications at the top of the script and you will immediately get an intuition for how it works. More information is detailed below.
+The script `BEC_Demo_Choice` shows how easy it is to put a choice on screen. Fill in a minimal amount of specifications in the script and you will immediately get an intuition for how it works. More information is detailed below.
 
 ### Four types of choices
 The purpose of the presented decisions is to leverage economic discounting behavior, by making participants choose between a highly rewarded but costly option on the one hand, and an uncostly option associated with a smaller reward. We present choices of four types:
@@ -38,7 +38,7 @@ In the example script `BEC_Master_Mood`, the data of all trials are gathered in 
 >     end
 
 There are a number of different functions in the BECHAMEL toolbox called to present the choices. This is how they work:
-* `BEC_ShowChoice` is the function that you call and that prepares, presents, and stores the choice.
+* `BEC_ShowChoice` is the function that you call and that prepares, presents, and stores the choice. It also monitors for a response: a keypress on a computer, or a touch when the screen is tactile.
     * `BEC_DrawChoiceScreen` is literally a drawing function; it puts all the text and graphics on screen for any choice type. It also selects which cost is being drawn, which is done by either of the following auxiliary functions:
         * `BEC_DrawDelayCost`, `BEC_DrawRiskCost`, `BEC_DrawPhysicalEffortCost`,`BEC_DrawMentalEffortCost`. The bilateral cost visualization is put on screen.
 
