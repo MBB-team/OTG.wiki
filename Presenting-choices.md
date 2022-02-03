@@ -86,6 +86,13 @@ We chose to present the choices with a visualization of the costs, rather than a
 
 [[https://github.com/MBB-team/BECHAMEL/blob/master/Stimuli/EmoOnline/online_delay.png|alt=delai]]
 
+**Verbose: risk**
+
+[[https://github.com/MBB-team/BECHAMEL/blob/master/Stimuli/EmoOnline/online_risk.png|alt=risque]]
+
+**Verbose: effort**
+
+[[https://github.com/MBB-team/BECHAMEL/blob/master/Stimuli/EmoOnline/online_effort.png|alt=effort]]
 
 **Example implementation: with emotions**
 
