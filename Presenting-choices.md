@@ -85,7 +85,7 @@ We chose to present the choices with a visualization of the costs, rather than a
 
 **Verbose: delay**
 
-[[https://github.com/MBB-team/BECHAMEL/blob/master/Stimuli/EmoOnline/delay.png|alt=delai]]
+[[https://github.com/MBB-team/BECHAMEL/blob/master/Stimuli/Slide5.png|alt=delai]]
 
 **Verbose: risk**
 
