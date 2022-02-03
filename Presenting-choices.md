@@ -82,6 +82,7 @@ We chose to present the choices with a visualization of the costs, rather than a
 
 ***
 
+
 **Verbose: delay**
 
 [[https://github.com/MBB-team/BECHAMEL/blob/master/Stimuli/EmoOnline/delay.png|alt=delai]]
@@ -96,7 +97,7 @@ We chose to present the choices with a visualization of the costs, rather than a
 
 **Example implementation: with emotions**
 
-[[https://github.com/MBB-team/BECHAMEL/blob/master/Stimuli/EmoOnline/trialdemo.png|alt=COGEMO]]
+[[https://github.com/MBB-team/BECHAMEL/blob/master/Stimuli/trialdemo.png|alt=COGEMO]]
 
 [[https://github.com/MBB-team/BECHAMEL/blob/master/Stimuli/EmoOnline/ICMlogo.png|alt=Institut du Cerveau]]
 
