@@ -79,3 +79,25 @@ We chose to present the choices with a visualization of the costs, rather than a
 [[https://github.com/MBB-team/BECHAMEL/blob/master/Stimuli/choice_mentaleffort.png|alt=choice_mentaleffort]]
 
 
+
+***
+
+**Verbose: delay**
+
+[[https://github.com/MBB-team/BECHAMEL/blob/master/Stimuli/EmoOnline/delay.png|alt=delai]]
+
+**Verbose: risk**
+
+[[https://github.com/MBB-team/BECHAMEL/blob/master/Stimuli/EmoOnline/risk.png|alt=risque]]
+
+**Verbose: effort**
+
+[[https://github.com/MBB-team/BECHAMEL/blob/master/Stimuli/EmoOnline/effort.png|alt=effort]]
+
+**Example implementation: with emotions**
+
+[[https://github.com/MBB-team/BECHAMEL/blob/master/Stimuli/EmoOnline/trialdemo.png|alt=COGEMO]]
+
+[[https://github.com/MBB-team/BECHAMEL/blob/master/Stimuli/EmoOnline/ICMlogo.png|alt=Institut du Cerveau]]
+
+
