@@ -41,7 +41,7 @@ Choice data can be recovered from the _trialinfo_ structure. For example, if you
 >     trialinfo = struct2table(AllData.trialinfo);
 >     figure; scatter(trialinfo.Cost,trialinfo.SSReward,40,trialinfo.choiceSS,'filled')
 >     xlabel('Cost');ylabel('Small reward');title('Choices')
-
+You should get something that looks like the figure above on your screen.
 
 ### Visualizing the costs
 There are a number of different functions in the BECHAMEL toolbox called to present the choices. This is how they work:
