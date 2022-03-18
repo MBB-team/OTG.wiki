@@ -29,20 +29,26 @@ Presenting a choice on screen is very simple and requires only the minimal infor
 >     [trialoutput,exitflag] = BEC_ShowChoice(window,exp_settings,trialinput)
 Additionally, in _trialinput_ you can set the side at which the _SS_ option is presented, flag whether this is an example trial (which means there is more text on screen and the risk lottery is animated), specify the inter-trial interval during which a fixation cross is on screen, flag whether the pupil must be recorded with an eye tracker, and enter the trial number (which is used in setting the _scene_ for the pupil data).
 
-The output of the function is a structure containing all relevant information related to the choice that was just made. If the participant took too long to respond (i.e., the timeout time defined as _exp_settings.timings.max_resp_time_ was exceeded), then _choiceSS_ and _RT_ are set to NaN. Same is the case if the ESCAPE key was pressed, in which case _exitflag_ is set to 1.\
-In the example script `BEC_Master_Mood`, the data of all trials are gathered in a structure called ***trialinfo***. For reproducibility of the results and simplicity of using shared choice analysis functions later, it is strongly recommended to do the same:
+The output of the function is a structure containing all relevant information related to the choice that was just made. Most importantly, _choiceSS_ is the choice (1 for uncostly option chosen, 0 for costly option chosen) and _RT_ is the response time in seconds. If the participant took too long to respond (i.e., the timeout time defined as _exp_settings.timings.max_resp_time_ was exceeded), then _choiceSS_ and _RT_ are set to NaN. Same is the case if the ESCAPE key was pressed, in which case _exitflag_ is set to 1.\
+In most of the master scripts that are in the BECHAMEL toolbox, and notably in the **online trial generation** and **choice calibration** scripts, the data of all trials are gathered in a structure called ***trialinfo***. For reproducibility of the results and simplicity of using shared choice analysis functions later, it is strongly recommended to do the same:
 >     if choicetrial == 1
 >         AllData.trialinfo = trialoutput;
 >     else
 >         AllData.trialinfo(choicetrial) = trialoutput;
 >     end
 
+Choice data can be recovered from the _trialinfo_ structure. For example, if you want to visualize the choices that were made, consider the following lines of code:
+>     trialinfo = struct2table(AllData.trialinfo);
+>     figure; scatter(trialinfo.Cost,trialinfo.SSReward,40,trialinfo.choiceSS,'filled')
+>     xlabel('Cost');ylabel('Small reward');title('Choices')
+
+
+### Visualizing the costs
 There are a number of different functions in the BECHAMEL toolbox called to present the choices. This is how they work:
 * `BEC_ShowChoice` is the function that you call and that prepares, presents, and stores the choice. It also monitors for a response: a keypress on a computer, or a touch when the screen is tactile.
     * `BEC_DrawChoiceScreen` is literally a drawing function; it puts all the text and graphics on screen for any choice type. It also selects which cost is being drawn, which is done by either of the following auxiliary functions:
         * `BEC_DrawDelayCost`, `BEC_DrawRiskCost`, `BEC_DrawPhysicalEffortCost`,`BEC_DrawMentalEffortCost`. The bilateral cost visualization is put on screen. (Note: the visualization of delay below is new, it looked different before. The old version can still be found in `BEC_DrawDelayCost2`.)
 
-### Visualizing the costs
 We chose to present the choices with a visualization of the costs, rather than a number on screen. The logic was that this would hopefully reduce heuristic decision-making (e.g., _"I reject any risk >40%"_). The reward, in euros, is still shown as a number rounded to multiples of 0.10€. When _trialinput.Example = 1_, there is more accompanying text on screen; otherwise, only the visualized costs and rewards are on screen. To represent the cost level, a red shaded area in a symbolic representation of the cost was chosen.
 
 
