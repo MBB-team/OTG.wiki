@@ -1,6 +1,6 @@
 ### The logic of BECHAMEL
 
-The easiest way to get started is by having a look at the example master scripts `BEC_Master_Mood` and `BEC_Master_Emotion`. Throughout this wiki, the nomenclature and function usage from that example script will be used.
+The easiest way to get started is by having a look at the example master scripts that you find in the "Projects" directory. 
 
 In BECHAMEL, you will find two structures that are constantly referred to: ***AllData*** and ***exp_settings***. Almost all functions require one of these structures to be inserted. The first, unsurprisingly, is coded so as to make a single structure that contains all collected data. The second structure contains all the settings that are required when using BECHAMEL - there are very few fixed values in all of the scripts and functions in the toolbox, so you can customize a great deal about the experiment by editing this structure. Make sure you browse through the settings and see if the defaults are suited for your experiment.\
 The idea behind these structures is to be as comprehensive as possible, so that only few specifications are required as input to most functions in the toolbox - this keeps things oversightly. Below, more elaborate information about these two structures is given.
