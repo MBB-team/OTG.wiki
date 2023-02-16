@@ -1,4 +1,4 @@
-BECHAMEL includes a few functions that are typically useful for any experiment:
+The OTG toolbox includes a few functions that are typically useful for any experiment:
 
 1. **Fixation cross** with `BEC_Fixation` puts a fixation cross on screen of which the visual appearance is controlled by ***exp_settings***. The participant has the opportunity to leave the experiment while the fixation cross is on screen by pressing ESCAPE.
 
