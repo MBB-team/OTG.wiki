@@ -60,7 +60,7 @@ We chose to present the choices with a visualization of the costs, rather than a
 
 [[https://github.com/MBB-team/BECHAMEL/blob/master/Stimuli/choice_delay.png|alt=choice_delay]]
 
-**Risk: example trial**
+**Risk: example trial**\
 (Note that the shades of green and red visualized in the figures below are outdated; in the current version of the toolbox there is a colour-corrected combination to accommodate red/green colorblind participants.)
 
 [[https://github.com/MBB-team/BECHAMEL/blob/master/Stimuli/choice_risk_example.png|alt=choice_risk_example]]
