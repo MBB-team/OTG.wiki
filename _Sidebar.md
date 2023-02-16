@@ -5,5 +5,5 @@
 * ### [Presenting choices](https://github.com/MBB-team/BECHAMEL/wiki/Presenting-choices)
 * ### [Online trial generation](https://github.com/MBB-team/BECHAMEL/wiki/Online-trial-generation)
 * ### [Choice calibration](https://github.com/MBB-team/BECHAMEL/wiki/Choice-calibration)
-* ### [Plugins and timing](https://github.com/MBB-team/BECHAMEL/wiki/Plugins-and-timing)
+* ### [Touchscreens, plugins, and timing](https://github.com/MBB-team/BECHAMEL/wiki/Plugins-and-timing)
 * ### [Useful functions](https://github.com/MBB-team/BECHAMEL/wiki/Useful-functions)
