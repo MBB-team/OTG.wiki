@@ -8,7 +8,7 @@ This is the most straightforward demonstration of how choices are visualized (se
 Run this script to see how online trial generation works. A reduced-sized Psychtoolbox screen appears and a battery of choices is presented. With each decision you make, the updating of the indifference curve that describes your preferences is visualized in a separate MATLAB figure. The script is elaborately commented with more information.
 
 * `BEC_Demo_DEER_Calibration.m`\
-This could be the master script of an experiment. The participant views instructions (slides in the "Stimuli" folder), sees example trials, and performs a choice battery (i.e. the calibration) for each of the 4 cost types: delay, physical effort, mental effort, and risk (D.E.E.R.).\
+This could be the master script of an experiment. The participant views instructions (slides in the **Stimuli** folder), sees example trials, and performs a choice battery (i.e. the calibration) for each of the 4 cost types: delay, physical effort, mental effort, and risk (D.E.E.R.).\
 At the end, you have an estimate of the participant's individual indifference curve for each cost type. If the experiment ends here, this information can be used to compare individuals: some people display steep discounting, others don't.
 
 * `BEC_Demo_DEER_Multisession.m`\
