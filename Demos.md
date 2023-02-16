@@ -5,7 +5,7 @@ Note that these demo scripts also make use of the various convenience functions 
 This is the most straightforward demonstration of how choices are visualized (see also [this page](https://github.com/MBB-team/OTG/wiki/Presenting-choices)). You will see how little information needs to be minimally specified to present choices. Run the script to open a Psychtoolbox window and make some example decisions.
 
 * `BEC_Demo_Calibration.m`\
-Run this script to see how online trial generation works. A reduced-sized Psychtoolbox screen appears and a battery of choices is presented. With each decision you make, the updating of the indifference curve that describes your preferences is visualized in a separate MATLAB figure. The script is elaborately commented with more information.
+Run this script to see how online trial generation works (see also [this page](https://github.com/MBB-team/OTG/wiki/Choice-calibration)). A reduced-sized Psychtoolbox screen appears and a battery of choices is presented. With each decision you make, the updating of the indifference curve that describes your preferences is visualized in a separate MATLAB figure. The script is elaborately commented with more information.
 
 * `BEC_Demo_DEER_Calibration.m`\
 This could be the master script of an experiment. The participant views instructions (slides in the **Stimuli** folder), sees example trials, and performs a choice battery (i.e. the calibration) for each of the 4 cost types: delay, physical effort, mental effort, and risk (D.E.E.R.).\
