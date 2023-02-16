@@ -1,9 +1,16 @@
 BECHAMEL can be used compatibly with a number of devices that you may need for your experiment. Moreover, the way that timestamps are collected throughout the toolbox is optimized and made easy for close correspondence between the experimental computer and any external devices.
 
-### Compatible devices
-First of all, you can run BECHAMEL on devices that have tactile screens, such as the **Windows Surface Pro** and the **touchscreen computers** at PRISME. (These devices are also considered "plugins" for present purposes.)\
+### Tablets
+First of all, you can run BECHAMEL on devices that have tactile screens, such as the **Windows Surface**. 
 At present, the functions `BEC_ShowChoice` and `BEC_RateEmotion` are compatible with tactile screens - respectively, you can tap on the option you want to select in a binary choice, and slide a slider for dimensional ratings. Just enter at the beginning of your experiment:
 >     AllData.plugins.touchscreen = 1; %This is a logical
+
+If you are running your experiment on a Windows Surface, these settings are recommended for enhanced visual appearance of the choice and rating screens:
+>     AllData.exp_settings.font.RatingFontSize = 60; %Set fonts larger for the Surface, which has a high PPI
+>     AllData.exp_settings.font.FixationFontSize = 80; %Set fonts larger for the Surface, which has a high PPI
+>     AllData.exp_settings.font.RewardFontSize = 60; %Set fonts larger for the Surface, which has a high PPI
+>     AllData.exp_settings.choicescreen.costbox_left = [2/16 1/6 6.5/16 6/10]; %Left cost visualization is drawn in this "box"
+>     AllData.exp_settings.choicescreen.costbox_right = [9.5/16 1/6 14/16 6/10]; %Right cost visualization is drawn in this "box"
 
 Moreover, BECHAMEL can interact with the following external devices:
 * **The EyeTribe eyetracker** for recording pupil dilation and gaze location. Contrary to the devices below, EyeTribe stores data in a buffer on the same device. BECHAMEL does not currently have a function for storing this data. See the [MBB wiki page about eyetracking](https://sites.google.com/view/mbb-wiki/getting-data/eye-tracking?authuser=1) for more information.
