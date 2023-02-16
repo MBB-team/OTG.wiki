@@ -12,6 +12,10 @@ If you are running your experiment on a Windows Surface, these settings are reco
 >     AllData.exp_settings.choicescreen.costbox_left = [2/16 1/6 6.5/16 6/10]; %Left cost visualization is drawn in this "box"
 >     AllData.exp_settings.choicescreen.costbox_right = [9.5/16 1/6 14/16 6/10]; %Right cost visualization is drawn in this "box"
 
+Some functions are especially convenient when you are running an OTG experiment on a tablet:\
+`BEC_Tactile_PatientID.m`
+`BEC_Tactile_EscapeScreen.m`
+
 ### External devices ("plugins")
 The OTG toolbox can interact with the following external devices:
 * **The EyeTribe eyetracker** for recording pupil dilation and gaze location. Contrary to the devices below, EyeTribe stores data in a buffer on the same device. 
