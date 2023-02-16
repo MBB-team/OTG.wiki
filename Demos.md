@@ -1,8 +1,11 @@
-This page lists some of the already existing studies that implement BECHAMEL. If you are looking to use BECHAMEL for your experiment, you may want to take a look at the projects listed here and see if they correspond to your needs.
+If you are thinking of using OTG for your experiment, you may want to take a look at the demo scripts that are in the toolbox.
+
+* `BEC_Demo_Choice.m`
+This is the most straightforward demonstration of how choices are visualized. 
 
 * `BEC_Demo_DEER_Calibration.m`
 
-* `BEC_Demo_Multisession.m`
+
 
 * `BEC_Master_Clecy.m`
 
