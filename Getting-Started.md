@@ -1,4 +1,4 @@
-_If you are looking for a hands-on approach to getting started quickly, have a look at the already existing studies that implement BECHAMEL and their master scripts that you find in the "Projects" directory, and their descriptions on the [corresponding page of this Wiki](https://github.com/MBB-team/BECHAMEL/wiki/Projects)._
+_If you are looking for a hands-on approach to getting started quickly, have a look at the Demo scripts. They are described [here](https://github.com/MBB-team/BECHAMEL/wiki/Demos)._
 
 ### The logic of BECHAMEL
 
