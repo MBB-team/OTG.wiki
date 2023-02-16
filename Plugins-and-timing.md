@@ -1,4 +1,4 @@
-The OTG toolbox can be used compatibly with a number of devices that you may need for your experiment. Moreover, the way that timestamps are collected throughout the toolbox is optimized and made easy for close correspondence between the experimental computer and any external devices.
+The OTG toolbox can be used compatibly with a number of devices that you may need for your experiment. Moreover, the way that timestamps are collected throughout the toolbox is optimized and made easy for close correspondence between the experimental computer and any external devices (notably, by sending triggers).
 
 ### Tablets
 First of all, you can run the OTG toolbox on devices that have tactile screens, such as the **Windows Surface**. 
@@ -14,25 +14,14 @@ If you are running your experiment on a Windows Surface, these settings are reco
 
 ### External devices ("plugins")
 The OTG toolbox can interact with the following external devices:
-* **The EyeTribe eyetracker** for recording pupil dilation and gaze location. Contrary to the devices below, EyeTribe stores data in a buffer on the same device. The OTG toolbox does not currently have a function for storing this data. See the [MBB wiki page about eyetracking](https://sites.google.com/view/mbb-wiki/getting-data/eye-tracking?authuser=1) for more information.
+* **The EyeTribe eyetracker** for recording pupil dilation and gaze location. Contrary to the devices below, EyeTribe stores data in a buffer on the same device. 
 * **BIOPAC** for recording physiological activity such as electrodermal activity (skin conductance), photoplethysmography (heart rate), and electromyography (muscle activity).
-* **Arduino** microcontrollers used to send triggers to Neuralynx when recording intracranial EEG.
+* **Arduino** microcontrollers used to send triggers to external devices (e.g., in our past experiments, to a Neuralynx device when recording intracranial EEG).
 
 With the OTG toolbox, you can send event triggers to these devices using the function `BEC_Timekeeping` - see below.\
+You can use this script as an inspiration and modify it to serve your needs with other experimental devices you may have plugged in.
 (Note that these devices come with their own toolboxes that need to be installed on your computer and accessible in the MATLAB search path.)
-
-By default, the OTG toolbox assumes that no plugins exist. If you do use any of the aforementioned devices, specify them as follows.
-* ***For pupil recordings***
->     AllData.plugins.pupil = 1; %This is a logical. Set it at the beginning of your experiment.
->     AllData.plugins.scene = 88; %(example) This is the "scene" that is set by EyeTribe - you can modify this value manually throughout your experiment.
-Make sure you initialize the eyetracker before you use `BEC_Timekeeping`. When during the experiment the Escape key is pressed and `BEC_ExitExperiment` is called, the EyeTribe is un-initialized in that function.
-
-* ***For iEEG recordings***
->     AllData.plugins.Arduino = 1; %This is a logical. Set it at the beginning of your experiment.
->     OpenArduinoPort(BEC_GetCOMport); %The function "BEC_GetCOMport" will output the name (a string) of the USB port that Arduino is connected with.
-When during the experiment the Escape key is pressed and `BEC_ExitExperiment` is called, the Arduino port is closed in that function.
-
-* ***For BIOPAC recordings***
+Here is an example of how you would specify, when you initialize your experiment, that you are taking physiological recordings with BIOPAC:
 >     AllData.plugins.BIOPAC = 1; %This is a logical. Set it at the beginning of your experiment.
 Make sure you start your recording in BIOPAC and your trigger channel is open before you use `BEC_Timekeeping`. When during the experiment the Escape key is pressed and `BEC_ExitExperiment` is called, the BIOPAC trigger recording channel is closed in that function.
 
