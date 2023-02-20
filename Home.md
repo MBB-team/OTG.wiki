@@ -1,3 +1,8 @@
+### Welcome to this wiki
+* The page [Getting Started](https://github.com/MBB-team/OTG/wiki/Getting-Started) shows how the toolbox works and the [Demos](https://github.com/MBB-team/OTG/wiki/Demos) page shows simple examples.
+* The pages [Presenting Choices](https://github.com/MBB-team/OTG/wiki/Presenting-choices) and [Online Trial Generation](https://github.com/MBB-team/OTG/wiki/Online-trial-generation) explain the two core functionalities of this toolbox. [Choice Calibration](https://github.com/MBB-team/OTG/wiki/Choice-calibration) is a notable application.
+* Additional functionalities of the toolbox can be found on the [Touchscreens, plugins, and timing](https://github.com/MBB-team/OTG/wiki/Touchscreens,-plugins,-and-timing) and [Useful functions](https://github.com/MBB-team/OTG/wiki/Useful-functions) pages.
+
 ### What is OTG?
 OTG stands for **Online Trial Generation**, which is the algorithm at the heart of this toolbox. Its purpose is to produce economic choice trials in decision-making experiments where the participant makes cost-benefit trade-offs. Importantly, economic choices are _not_ created before the experiment starts, but while the decision-maker performs the experiment. The main objective of this toolbox is to apply an algorithm that generates such trials and updates an estimate of the decision-maker's indifference curve with every choice that is made. A secondary purpose is to present these generated trials in an idiosyncratic way (notably, with a symbolic visual representation of the costs).
 
