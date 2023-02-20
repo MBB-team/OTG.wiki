@@ -15,5 +15,5 @@ The OTG toolbox makes use of two other toolboxes: the [Psychtoolbox](http://psyc
 
 The ambition has been to make the OTG toolbox, in its entirety or only just its components, easy and intuitive to use. This should encourage users to apply it to their experiments and produce results that are comparable and reproducible between studies.
 
-The toolbox was first developed in 2020, when it was used and improved in multiple experiments. 
+The toolbox was first developed in 2020, and since then it has been used and improved throughout multiple studies by myself and collaborators. 
 As of 2021, this wiki is online. Should the information on this wiki not suffice, you can e-mail me (roelandheerema@hotmail.com).
