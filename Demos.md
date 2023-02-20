@@ -1,5 +1,5 @@
 If you are thinking of using OTG for your experiment, you may want to take a look at the demo scripts that are in the toolbox.
-Note that these demo scripts also make use of the various convenience functions that are in the toolbox, and that may serve your experimental needs, too. 
+Note that these demo scripts also make use of the various convenience functions that are in the toolbox, and that these may serve your experimental needs, too. 
 
 * `BEC_Demo_Choice.m`\
 This is the most straightforward demonstration of how choices are visualized (see also [this page](https://github.com/MBB-team/OTG/wiki/Presenting-choices)). You will see how little information needs to be minimally specified to present choices. Run the script to open a Psychtoolbox window and make some example decisions.
