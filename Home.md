@@ -1,6 +1,6 @@
 ### Welcome to this wiki
 * The page [Getting Started](https://github.com/MBB-team/OTG/wiki/Getting-Started) shows how the toolbox works and the [Demos](https://github.com/MBB-team/OTG/wiki/Demos) page shows simple examples.
-* The pages [Presenting Choices](https://github.com/MBB-team/OTG/wiki/Presenting-choices) and [Online Trial Generation](https://github.com/MBB-team/OTG/wiki/Online-trial-generation) explain the two core functionalities of this toolbox. [Choice Calibration](https://github.com/MBB-team/OTG/wiki/Choice-calibration) is a notable application.
+* The pages [Presenting Choices](https://github.com/MBB-team/OTG/wiki/Presenting-choices) and [Online Trial Generation](https://github.com/MBB-team/OTG/wiki/Online-trial-generation) explain the two core functionalities of this toolbox. [Choice Calibration](https://github.com/MBB-team/OTG/wiki/Choice-calibration) is a notable application of online trial generation.
 * Additional functionalities of the toolbox can be found on the [Touchscreens, plugins, and timing](https://github.com/MBB-team/OTG/wiki/Touchscreens,-plugins,-and-timing) and [Useful functions](https://github.com/MBB-team/OTG/wiki/Useful-functions) pages.
 
 ### What is OTG?
