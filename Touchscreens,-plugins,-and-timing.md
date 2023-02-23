@@ -14,7 +14,7 @@ If you are running your experiment on a Windows Surface, these settings are reco
 
 Some functions are especially convenient when you are running an OTG experiment on a tablet:\
 `BEC_Tactile_PatientID.m`: present a screen where you can enter an ID of the patient/participant, which will be used to save the dataset in the **Experiment data** directory.\
-`BEC_Tactile_EscapeScreen.m`: present a screen that asks to confirm whether you want to interrupt the experiment if the [X] is pressed on the top right corner of the screen (or the ESCAPE key in case a keyboard is attached to the tablet).\
+`BEC_Tactile_EscapeScreen.m`: present a screen that asks to confirm whether you want to interrupt the experiment if the [X] is pressed on the top right corner of the screen (or the ESCAPE key in case a keyboard is attached to the tablet).
 
 ### External devices ("plugins")
 The OTG toolbox can interact with the following external devices:
