@@ -39,7 +39,7 @@ We suggest you always use the VBA version of the online trial generation functio
 
 In both functions, most of the **settings** for online trial generation are the same. Have a look at the choice trial generation [section on the ***Getting Started*** page](https://github.com/MBB-team/BECHAMEL/wiki/Getting-Started#the-exp_settings-structure) to see which settings must be adjusted for your experimental needs, and which are better left untouched./
 The **output** of both online trial generation functions is also the same. Behaviour of the participant is stored in _AllData.trialinfo_ and results from the algorithm can be found in _AllData.OTG_posterior.(cost)_:
-* _muPhi_: the most recent estimate of the 6 parameters (the first parameter is the intercept, parameters 2-6 are slopes 1-5 of cost bins 1-5)
+* _muPhi_: the most recent estimate of the 6 parameters (the first parameter is the intercept, parameters 2-6 are slopes 1-5 of cost bins 1-5). Note that these values are the _log_-transformed! Take _exp(muPhi)_ to get the 'true', positively-constrained parameter estimates.
 * _all_muPhi_: the history of all parameter estimates for the given cost type
 * _P_indiff_: the estimate of the indifference grid that is used for sampling the upcoming cost.
 
