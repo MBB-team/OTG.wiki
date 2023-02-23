@@ -1,5 +1,8 @@
 ### Start with a demo
-The script `BEC_Demo_Choice` shows how easy it is to put a choice on screen. Fill in a minimal amount of specifications in the script and you will immediately get an intuition for how it works. More information is detailed below.
+The script `BEC_Demo_Choice` shows how easy it is to put a choice on screen. Fill in a minimal amount of specifications in the script and you will immediately get an intuition for how it works.
+
+### Instructions
+The original instructions for the choice task as we applied it in the Paris Brain Institute can be found in the **Stimuli** folder. You can find the original PowerPoint file but also slides saved as images that are used in presenting the instructions to the participant using `BEC_InstructionScreens.m`.
 
 ### Four types of costs
 The purpose of the presented decisions is to quantify economic discounting behavior, by making participants choose between a highly rewarded but costly option on the one hand, and an uncostly option with a smaller reward. We present choices with 4 different cost types:
