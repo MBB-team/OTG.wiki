@@ -1,6 +1,6 @@
-The OTG toolbox includes a few functions that are typically useful for any experiment:
+The OTG toolbox includes a few functions that are typically useful for any Psychtoolbox-based experiment:
 
-1. **Fixation cross** with `BEC_Fixation` puts a fixation cross on screen of which the visual appearance is controlled by ***exp_settings***. The participant has the opportunity to leave the experiment while the fixation cross is on screen by pressing ESCAPE.
+1. **Fixation cross** with `BEC_Fixation` puts a fixation cross on screen of which the visual appearance is controlled in the ***exp_settings*** structure. The participant has the opportunity to leave the experiment while the fixation cross is on screen by pressing ESCAPE.
 
 2. **Monitor a specific keypress** with `BEC_WaitForKeyPress`. Enter the name of one or more keys, and the function will only output when the selected key or keys are pressed. It also has an arbitrary timeout time if no keys are pressed for a very long time.
 
