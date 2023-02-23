@@ -12,3 +12,4 @@ Similarly, the function `BEC_Show_Another_Example.m` asks if you would like to s
 4. **Exit the experiment** with `BEC_ExitExperiment.m`. When this function is called, data is saved, everything is properly closed (e.g. the Psychtoolbox window) and any plugins are safely disconnected. 
 
 ### Ratings
+We did a number of studies where participants rated feelings with a slider on one or multiple analog scales presented on a screen by the function `BEC_RateEmotion.m`. The settings in _exp_settings.ratings.(which_rating)_ allow for controlling how many analog scales appear on screen, the dimensions (e.g. "mood"), their extreme values (e.g. "0" and "10"), 
