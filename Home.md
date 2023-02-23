@@ -8,7 +8,7 @@ OTG stands for **Online Trial Generation**, which is the algorithm at the heart 
 
 The toolbox consists of scripts that have the prefix **BEC_** (for "Battery of Economic Choices"). Some of the functions are at the heart of the toolbox' functionality, notably:
 1. functions related to online trial generation,
-2. functions related to choice presentation and visualization.\
+2. functions related to choice presentation and visualization.
 
 In addition, the toolbox contains several convenience functions that we have applied in past experiments and that are likely to be useful to future studies, too. Finally, there are demo scripts that showcase the toolbox and that can be easily adapted for future experimental purposes.
 
