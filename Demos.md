@@ -13,3 +13,5 @@ At the end, you have an estimate of the participant's individual indifference cu
 
 * `BEC_Demo_DEER_Multisession.m`\
 Much like the _BEC_Demo_DEER_Calibration_, this could be the master script of a complete experiment. It goes further in the sense that it facilitates a follow-up session after the initial calibration. This allows for within-participant comparisons, as has been applied in studies where there was a clinical treatment or experimental manipulation between the calibration and the follow-up session. Here, the research question was whether preferences had shifted between the initial test (calibration) and the retest (follow-up).
+
+Note: before running these demos, make sure you have added VBA to your Matlab path (unless you have specified in the scripts that you want to use the non-VBA version of `BEC_OnlineTrialGeneration`)
